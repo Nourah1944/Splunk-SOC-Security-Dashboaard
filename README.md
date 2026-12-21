@@ -1,8 +1,9 @@
-SOC Security Monitoring Dashboard
+# SOC Security Monitoring Dashboard
 
+## Dashboard Preview
+![SOC Dashboard](Screenshots/01-SOC-Dashboard-Overview.Png)
 
-
-Project Overview
+## Project Overview
 
 
 
@@ -10,7 +11,7 @@ This project demonstrates the development of an interactive Security Operations 
 
 
 
-Project Objectives
+## Project Objectives
 
 
 
@@ -26,7 +27,7 @@ Project Objectives
 
 
 
-Lab Environment
+## Lab Environment
 
 
 
@@ -42,7 +43,7 @@ Lab Environment
 
 
 
-Dashboard Components
+## Dashboard Components
 
 
 
@@ -66,7 +67,7 @@ Dashboard Components
 
 
 
-Detection Logic
+## Detection Logic
 
 
 
@@ -78,7 +79,7 @@ These events indicate potentially suspicious activity and require further invest
 
 
 
-Skills Demonstrated
+## Skills Demonstrated
 
 
 
@@ -98,7 +99,7 @@ Skills Demonstrated
 
 
 
-Conclusion
+## Conclusion
 
 
 
