@@ -1,0 +1,536 @@
+{
+    "title": "SOC Security Monitoring Dashboard",
+    "description": "",
+    "inputs": {
+        "input_global_trp": {
+            "options": {
+                "defaultValue": "-30d@d,now",
+                "token": "global_time"
+            },
+            "title": "Global Time Range",
+            "type": "input.timerange"
+        }
+    },
+    "defaults": {
+        "dataSources": {
+            "ds.search": {
+                "options": {
+                    "queryParameters": {
+                        "earliest": "$global_time.earliest$",
+                        "latest": "$global_time.latest$"
+                    }
+                }
+            },
+            "ds.spl2": {
+                "options": {
+                    "queryParameters": {
+                        "earliest": "$global_time.earliest$",
+                        "latest": "$global_time.latest$"
+                    }
+                }
+            }
+        },
+        "visualizations": {
+            "global": {
+                "showProgressBar": true
+            }
+        }
+    },
+    "visualizations": {
+        "viz_47e9O4V8": {
+            "context": {
+                "convertedColorRange": [
+                    {
+                        "from": 100,
+                        "value": "#dc4e41"
+                    },
+                    {
+                        "from": 70,
+                        "to": 100,
+                        "value": "#f1813f"
+                    },
+                    {
+                        "from": 30,
+                        "to": 70,
+                        "value": "#f8be34"
+                    },
+                    {
+                        "from": 0,
+                        "to": 30,
+                        "value": "#0877a6"
+                    },
+                    {
+                        "to": 0,
+                        "value": "#53a051"
+                    }
+                ]
+            },
+            "dataSources": {
+                "primary": "ds_pT37gkGm"
+            },
+            "options": {
+                "majorColor": "#171d21",
+                "numberPrecision": 2,
+                "shouldUseThousandSeparators": true,
+                "sparklineDisplay": "below",
+                "trendDisplay": "absolute",
+                "unitPosition": "after"
+            },
+            "title": "Failed Login Rate (%)",
+            "type": "splunk.singlevalue"
+        },
+        "viz_Rnmcc5Ud": {
+            "dataSources": {
+                "primary": "ds_eLa2CVG4"
+            },
+            "options": {
+                "dataValuesDisplay": "off",
+                "legendDisplay": "right",
+                "legendMode": "standard",
+                "legendTruncation": "ellipsisMiddle",
+                "lineWidth": 2,
+                "nullValueDisplay": "gaps",
+                "showIndependentYRanges": false,
+                "showOverlayY2Axis": false,
+                "showRoundedY2AxisLabels": false,
+                "showSplitSeries": false,
+                "showY2MajorGridLines": true,
+                "xAxisLabelRotation": 0,
+                "xAxisTitleVisibility": "show",
+                "y2AxisAbbreviation": "auto",
+                "y2AxisScale": "linear",
+                "y2AxisTitleVisibility": "show",
+                "yAxisAbbreviation": "auto",
+                "yAxisScale": "linear",
+                "yAxisTitleVisibility": "show"
+            },
+            "title": "Failed Login Trend",
+            "type": "splunk.line"
+        },
+        "viz_dQi3Mz6s": {
+            "dataSources": {
+                "primary": "ds_hfOrSAEi"
+            },
+            "options": {
+                "dataValuesDisplay": "off",
+                "legendDisplay": "right",
+                "legendTruncation": "ellipsisMiddle",
+                "showIndependentYRanges": false,
+                "showRoundedY2AxisLabels": false,
+                "showSplitSeries": false,
+                "showY2MajorGridLines": true,
+                "stackMode": "auto",
+                "xAxisTitleVisibility": "show",
+                "y2AxisAbbreviation": "auto",
+                "y2AxisTitleVisibility": "show",
+                "yAxisAbbreviation": "auto",
+                "yAxisScale": "linear",
+                "yAxisTitleVisibility": "show"
+            },
+            "title": "Top 5 Accounts by Failed Logins",
+            "type": "splunk.bar"
+        },
+        "viz_e9EYyq7G": {
+            "context": {
+                "convertedColorRange": [
+                    {
+                        "from": 100,
+                        "value": "#dc4e41"
+                    },
+                    {
+                        "from": 70,
+                        "to": 100,
+                        "value": "#f1813f"
+                    },
+                    {
+                        "from": 30,
+                        "to": 70,
+                        "value": "#f8be34"
+                    },
+                    {
+                        "from": 0,
+                        "to": 30,
+                        "value": "#0877a6"
+                    },
+                    {
+                        "to": 0,
+                        "value": "#53a051"
+                    }
+                ]
+            },
+            "dataSources": {
+                "primary": "ds_DcMYWWKL"
+            },
+            "options": {
+                "majorColor": "#171d21",
+                "numberPrecision": 0,
+                "shouldUseThousandSeparators": true,
+                "sparklineDisplay": "below",
+                "trendDisplay": "absolute",
+                "unitPosition": "after"
+            },
+            "title": "Suspicious Logins Count",
+            "type": "splunk.singlevalue"
+        },
+        "viz_eWu6ymo7": {
+            "context": {
+                "convertedColorRange": [
+                    {
+                        "from": 100,
+                        "value": "#dc4e41"
+                    },
+                    {
+                        "from": 70,
+                        "to": 100,
+                        "value": "#f1813f"
+                    },
+                    {
+                        "from": 30,
+                        "to": 70,
+                        "value": "#f8be34"
+                    },
+                    {
+                        "from": 0,
+                        "to": 30,
+                        "value": "#0877a6"
+                    },
+                    {
+                        "to": 0,
+                        "value": "#53a051"
+                    }
+                ]
+            },
+            "dataSources": {
+                "primary": "ds_ldV3uGpH"
+            },
+            "options": {
+                "majorColor": "#171d21",
+                "numberPrecision": 0,
+                "shouldUseThousandSeparators": true,
+                "sparklineDisplay": "below",
+                "trendDisplay": "absolute",
+                "unitPosition": "after"
+            },
+            "title": "Total Failed Logins",
+            "type": "splunk.singlevalue"
+        },
+        "viz_kdu7Z4c4": {
+            "dataSources": {
+                "primary": "ds_qyHUby7P"
+            },
+            "options": {
+                "collapseThreshold": 0.01
+            },
+            "title": "Failed Logins by Logon Type",
+            "type": "splunk.pie"
+        },
+        "viz_kwaiTTIS": {
+            "context": {
+                "convertedColorRange": [
+                    {
+                        "from": 100,
+                        "value": "#dc4e41"
+                    },
+                    {
+                        "from": 70,
+                        "to": 100,
+                        "value": "#f1813f"
+                    },
+                    {
+                        "from": 30,
+                        "to": 70,
+                        "value": "#f8be34"
+                    },
+                    {
+                        "from": 0,
+                        "to": 30,
+                        "value": "#0877a6"
+                    },
+                    {
+                        "to": 0,
+                        "value": "#53a051"
+                    }
+                ]
+            },
+            "dataSources": {
+                "primary": "ds_pUZvy3mw"
+            },
+            "options": {
+                "majorColor": "#171d21",
+                "numberPrecision": 0,
+                "shouldUseThousandSeparators": true,
+                "sparklineDisplay": "below",
+                "trendDisplay": "absolute",
+                "unitPosition": "after"
+            },
+            "title": "Total Successful Logins",
+            "type": "splunk.singlevalue"
+        },
+        "viz_p6CgaXJw": {
+            "dataSources": {
+                "primary": "ds_yW7eJzfp"
+            },
+            "options": {
+                "dataValuesDisplay": "off",
+                "legendDisplay": "right",
+                "legendTruncation": "ellipsisMiddle",
+                "showIndependentYRanges": false,
+                "showRoundedY2AxisLabels": false,
+                "showSplitSeries": false,
+                "showY2MajorGridLines": true,
+                "stackMode": "auto",
+                "xAxisTitleVisibility": "show",
+                "y2AxisAbbreviation": "auto",
+                "y2AxisTitleVisibility": "show",
+                "yAxisAbbreviation": "auto",
+                "yAxisScale": "linear",
+                "yAxisTitleVisibility": "show"
+            },
+            "title": "Top 5 Source IPs by Failed Logins",
+            "type": "splunk.bar"
+        },
+        "viz_utSjJOeO": {
+            "dataSources": {
+                "primary": "ds_Q8MOZiJD"
+            },
+            "options": {
+                "count": 20,
+                "dataOverlayMode": "none",
+                "drilldown": "none",
+                "showInternalFields": false,
+                "showRowNumbers": false
+            },
+            "title": "Successful Logins After Multiple Failures",
+            "type": "splunk.table"
+        }
+    },
+    "dataSources": {
+        "ds_DcMYWWKL": {
+            "name": "Suspicious Logins Count search",
+            "options": {
+                "query": "index=* sourcetype=\"WinEventLog:Security\" (EventCode=4624 OR EventCode=4625) | eval target_account=mvindex(Account_Name,-1) | where isnotnull(Source_Network_Address) AND Source_Network_Address!=\"-\" | sort 0 _time | streamstats time_window=5m count(eval(EventCode==4625)) as Failed_Attempts by target_account Source_Network_Address host | where EventCode=4624 AND Failed_Attempts>=5 | stats count as Suspicious_Logins",
+                "queryParameters": {
+                    "earliest": "$global_time.earliest$",
+                    "latest": "$global_time.latest$",
+                    "sampleRatio": 1
+                }
+            },
+            "type": "ds.search"
+        },
+        "ds_Q8MOZiJD": {
+            "name": "Successful Logins After Multiple Failures search",
+            "options": {
+                "query": "index=* sourcetype=\"WinEventLog:Security\" (EventCode=4624 OR EventCode=4625) | eval target_account=mvindex(Account_Name,-1) | where isnotnull(Source_Network_Address) AND Source_Network_Address!=\"-\" | sort 0 _time | streamstats  time_window=5m count(eval(EventCode=4625))  as Failed_Attempts by target_account Source_Network_Address host  | where EventCode=4624 AND Failed_Attempts>=5 | table _time target_account Source_Network_Address host Failed_Attempts",
+                "queryParameters": {
+                    "earliest": "$global_time.earliest$",
+                    "latest": "$global_time.latest$",
+                    "sampleRatio": 1
+                }
+            },
+            "type": "ds.search"
+        },
+        "ds_eLa2CVG4": {
+            "name": "Failed Login Trend search",
+            "options": {
+                "query": "index=* sourcetype=\"WinEventLog:Security\" EventCode=4625 | timechart span=1d count as Failed_Logins",
+                "queryParameters": {
+                    "earliest": "$global_time.earliest$",
+                    "latest": "$global_time.latest$",
+                    "sampleRatio": 1
+                }
+            },
+            "type": "ds.search"
+        },
+        "ds_hfOrSAEi": {
+            "name": "Top 5 Accounts by Failed Logins search",
+            "options": {
+                "query": "index=* sourcetype=\"WinEventLog:Security\" EventCode=4625 | eval target_account=mvindex(Account_Name,-1) | stats count as Failed_Logins by target_account | sort -Failed_Logins | head 5",
+                "queryParameters": {
+                    "earliest": "$global_time.earliest$",
+                    "latest": "$global_time.latest$",
+                    "sampleRatio": 1
+                }
+            },
+            "type": "ds.search"
+        },
+        "ds_ldV3uGpH": {
+            "name": "Total Failed Logins - Single value search",
+            "options": {
+                "query": "index=* sourcetype=\"WinEventLog:Security\" EventCode=4625 | stats count as Failed_Logins",
+                "queryParameters": {
+                    "earliest": "$global_time.earliest$",
+                    "latest": "$global_time.latest$",
+                    "sampleRatio": 1
+                }
+            },
+            "type": "ds.search"
+        },
+        "ds_pT37gkGm": {
+            "name": "Failed Login Rate ___ search",
+            "options": {
+                "query": "index=* sourcetype=\"WinEventLog:Security\"  (EventCode=4624 OR EventCode=4625) | stats count as Total_Logins count(eval(EventCode=4625)) as Failed_Logins | eval Failed_Login_Rate=if(Total_Logins>0,round((Failed_Logins/Total_Logins)*100,2),null()) | table Failed_Login_Rate",
+                "queryParameters": {
+                    "earliest": "$global_time.earliest$",
+                    "latest": "$global_time.latest$",
+                    "sampleRatio": 1
+                }
+            },
+            "type": "ds.search"
+        },
+        "ds_pUZvy3mw": {
+            "name": "Total Successful Logins search",
+            "options": {
+                "query": "index=* sourcetype=\"WinEventLog:Security\" EventCode=4624 | stats count as Successful_Logins",
+                "queryParameters": {
+                    "earliest": "$global_time.earliest$",
+                    "latest": "$global_time.latest$",
+                    "sampleRatio": 1
+                }
+            },
+            "type": "ds.search"
+        },
+        "ds_qyHUby7P": {
+            "name": "Failed Logins by Logon Type search",
+            "options": {
+                "query": "index=* sourcetype=\"WinEventLog:Security\" EventCode=4625 | stats count as Failed_Logins by Logon_Type | sort -Failed_Logins",
+                "queryParameters": {
+                    "earliest": "$global_time.earliest$",
+                    "latest": "$global_time.latest$",
+                    "sampleRatio": 1
+                }
+            },
+            "type": "ds.search"
+        },
+        "ds_yW7eJzfp": {
+            "name": "Top 5 Source IPs by Failed Logins search",
+            "options": {
+                "query": "index=* sourcetype=\"WinEventLog:Security\" EventCode=4625 | where isnotnull(Source_Network_Address) AND Source_Network_Address!=\"-\" | stats count as Failed_Logins by Source_Network_Address | sort -Failed_Logins | head 5",
+                "queryParameters": {
+                    "earliest": "$global_time.earliest$",
+                    "latest": "$global_time.latest$",
+                    "sampleRatio": 1
+                }
+            },
+            "type": "ds.search"
+        }
+    },
+    "layout": {
+        "globalInputs": [
+            "input_global_trp"
+        ],
+        "layoutDefinitions": {
+            "layout_1": {
+                "options": {
+                    "height": 960,
+                    "width": 1440
+                },
+                "structure": [
+                    {
+                        "item": "viz_eWu6ymo7",
+                        "position": {
+                            "h": 160,
+                            "w": 345,
+                            "x": 10,
+                            "y": 10
+                        },
+                        "type": "block"
+                    },
+                    {
+                        "item": "viz_kwaiTTIS",
+                        "position": {
+                            "h": 160,
+                            "w": 345,
+                            "x": 365,
+                            "y": 10
+                        },
+                        "type": "block"
+                    },
+                    {
+                        "item": "viz_47e9O4V8",
+                        "position": {
+                            "h": 160,
+                            "w": 345,
+                            "x": 720,
+                            "y": 10
+                        },
+                        "type": "block"
+                    },
+                    {
+                        "item": "viz_Rnmcc5Ud",
+                        "position": {
+                            "h": 240,
+                            "w": 1410,
+                            "x": 10,
+                            "y": 180
+                        },
+                        "type": "block"
+                    },
+                    {
+                        "item": "viz_dQi3Mz6s",
+                        "position": {
+                            "h": 250,
+                            "w": 460,
+                            "x": 10,
+                            "y": 430
+                        },
+                        "type": "block"
+                    },
+                    {
+                        "item": "viz_p6CgaXJw",
+                        "position": {
+                            "h": 250,
+                            "w": 470,
+                            "x": 480,
+                            "y": 430
+                        },
+                        "type": "block"
+                    },
+                    {
+                        "item": "viz_kdu7Z4c4",
+                        "position": {
+                            "h": 250,
+                            "w": 470,
+                            "x": 950,
+                            "y": 430
+                        },
+                        "type": "block"
+                    },
+                    {
+                        "item": "viz_utSjJOeO",
+                        "position": {
+                            "h": 260,
+                            "w": 1410,
+                            "x": 10,
+                            "y": 690
+                        },
+                        "type": "block"
+                    },
+                    {
+                        "item": "viz_e9EYyq7G",
+                        "position": {
+                            "h": 160,
+                            "w": 345,
+                            "x": 1075,
+                            "y": 10
+                        },
+                        "type": "block"
+                    }
+                ],
+                "type": "absolute"
+            }
+        },
+        "options": {},
+        "tabs": {
+            "items": [
+                {
+                    "label": "New tab",
+                    "layoutId": "layout_1"
+                }
+            ]
+        }
+    },
+    "applicationProperties": {
+        "hideEdit": false,
+        "hideExport": false
+    }
+}
